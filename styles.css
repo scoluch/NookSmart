@@ -76,11 +76,14 @@ a:hover {
   border: 0;
 }
 
-/* Header — light sticky */
-.site-header {
+/* Header + sale banner stick together */
+.site-top {
   position: sticky;
   top: 0;
   z-index: 100;
+}
+
+.site-header {
   height: var(--header-h);
   display: flex;
   align-items: center;
@@ -1188,6 +1191,108 @@ a.icon-tile:focus-visible {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: stretch;
   }
+}
+
+/* Sitewide sale strip under header */
+.sale-banner {
+  background: linear-gradient(90deg, #e8b339 0%, #f0c44d 45%, #e8b339 100%);
+  border-bottom: 1px solid rgba(10, 20, 33, 0.12);
+}
+
+.sale-banner__text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem 0.9rem;
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+  font-weight: 700;
+  color: var(--bg-deep);
+  text-align: center;
+}
+
+.sale-banner__text strong {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.sale-banner__dates {
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.hero__sale {
+  align-self: stretch;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.75rem 1.5rem;
+  background: var(--bg-light);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  color: var(--text-dark);
+  box-shadow: var(--shadow);
+}
+
+.hero__sale-eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-blue);
+}
+
+.band--dark .hero__sale-title,
+.hero__sale-title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.5rem, 3vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+}
+
+.band--dark .hero__sale-offer,
+.hero__sale-offer {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.hero__sale-percent {
+  font-size: clamp(2.5rem, 6vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #c4921a;
+  display: inline-block;
+  margin-right: 0.15em;
+  vertical-align: -0.08em;
+}
+
+.band--dark .hero__sale-dates,
+.hero__sale-dates {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-dark-muted);
+}
+
+.band--dark .hero__sale-copy,
+.hero__sale-copy {
+  margin: 0 0 1.25rem;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--text-dark-muted);
+  max-width: 32ch;
+}
+
+.hero__sale .btn {
+  align-self: flex-start;
 }
 
 .hero__reviews {
